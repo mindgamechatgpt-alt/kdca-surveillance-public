@@ -3,10 +3,10 @@
   "data_kind": "official_kdca_aggregate_only",
   "interpretation_caution": "2026년 36주 인플루엔자 표본감시기관 확대. 2025년 비교는 해당 주차 원문 확인 자료에 한정.",
   "latest": {
-    "document_no": "20261125170119381",
-    "published_on": "2026-11-25",
-    "url": "https://dportal.kdca.go.kr/pot/bbs/BD_selectBbs.do?q_bbsDocNo=20261125170119381&q_bbsSn=1010&q_clsfNo=2",
-    "week": 47,
+    "document_no": "20261203163904112",
+    "published_on": "2026-12-03",
+    "url": "https://dportal.kdca.go.kr/pot/bbs/BD_selectBbs.do?q_bbsDocNo=20261203163904112&q_bbsSn=1010&q_clsfNo=2",
+    "week": 48,
     "year": 2026
   },
   "publication_status": "auto_validated",
@@ -23,6 +23,19 @@
       "source": "https://dportal.kdca.go.kr/pot/bbs/BD_selectBbs.do?q_bbsDocNo=20261125170119381&q_bbsSn=1010&q_clsfNo=2",
       "week": 46,
       "year": 2026
+    },
+    {
+      "after": 217,
+      "approval_basis": "official_followup_standing_policy",
+      "approved": true,
+      "approved_on": "2026-12-04",
+      "before": 215,
+      "metric": "covid",
+      "originalSource": "https://dportal.kdca.go.kr/pot/bbs/BD_selectBbs.do?q_bbsDocNo=20261125170119381&q_bbsSn=1010&q_clsfNo=2",
+      "reason_status": "not_separately_confirmed",
+      "source": "https://dportal.kdca.go.kr/pot/bbs/BD_selectBbs.do?q_bbsDocNo=20261203163904112&q_bbsSn=1010&q_clsfNo=2",
+      "week": 47,
+      "year": 2026
     }
   ],
   "schema": "kdca-verified-weekly/v1",
@@ -31,7 +44,7 @@
     "method": "official_html_body_and_4week_trend_consistency",
     "pdf_crosscheck": "not_independent",
     "scope": "approved_2026_weeks_official_followup_revisions_logged",
-    "source_sha256": "9dc8bbdef0511ff78f5d311bfae9a58f89a627e969552eff9f671df8be7245d4",
+    "source_sha256": "a87637482e5af4c0251e8858de77f03cbe803d0afecf236fda8258fa10ddb19f",
     "yoy_status": "unverified_null"
   },
   "weeks": [
@@ -156,11 +169,19 @@
       "year": 2026
     },
     {
-      "covid_hospital_admissions": 215,
+      "covid_hospital_admissions": 217,
       "covid_prior": null,
       "ili_per_1000_outpatients": 41.1,
       "ili_prior": null,
       "week": 47,
+      "year": 2026
+    },
+    {
+      "covid_hospital_admissions": 218,
+      "covid_prior": null,
+      "ili_per_1000_outpatients": 48.2,
+      "ili_prior": null,
+      "week": 48,
       "year": 2026
     }
   ]
