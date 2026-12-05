@@ -1,5 +1,5 @@
 {
-  "adoption_notice": "원문 HTML과 4주 추이 자동 대조. 공식 후속 발표의 과거 수치 변경은 전후·출처·별도 정정 사유 미확인 사실을 기록. 전년 비교는 미검증(null).",
+  "adoption_notice": "원문 HTML과 4주 추이 자동 대조. 전년 2025년 48주는 공식 HTML 본문·4주 추이 대조 후 보완. 다른 미확인 전년 비교값은 null 유지. 출처는 revision_history.",
   "data_kind": "official_kdca_aggregate_only",
   "interpretation_caution": "2026년 36주 인플루엔자 표본감시기관 확대. 2025년 비교는 해당 주차 원문 확인 자료에 한정.",
   "latest": {
@@ -36,6 +36,32 @@
       "source": "https://dportal.kdca.go.kr/pot/bbs/BD_selectBbs.do?q_bbsDocNo=20261203163904112&q_bbsSn=1010&q_clsfNo=2",
       "week": 47,
       "year": 2026
+    },
+    {
+      "year": 2026,
+      "week": 48,
+      "metric": "covid_prior",
+      "before": null,
+      "after": 138,
+      "approved": true,
+      "approved_on": "2026-12-05",
+      "source": "https://dportal.kdca.go.kr/pot/bbs/BD_selectBbs.do?q_bbsDocNo=20251204191001246&q_bbsSn=1010&q_clsfNo=2",
+      "originalSource": "https://dportal.kdca.go.kr/pot/bbs/BD_selectBbs.do?q_bbsDocNo=20261203163904112&q_bbsSn=1010&q_clsfNo=2",
+      "approval_basis": "manual_individual",
+      "reason_status": "official_2025W48_html_body_and_trend_checked"
+    },
+    {
+      "year": 2026,
+      "week": 48,
+      "metric": "flu_prior",
+      "before": null,
+      "after": 69.4,
+      "approved": true,
+      "approved_on": "2026-12-05",
+      "source": "https://dportal.kdca.go.kr/pot/bbs/BD_selectBbs.do?q_bbsDocNo=20251204191001246&q_bbsSn=1010&q_clsfNo=2",
+      "originalSource": "https://dportal.kdca.go.kr/pot/bbs/BD_selectBbs.do?q_bbsDocNo=20261203163904112&q_bbsSn=1010&q_clsfNo=2",
+      "approval_basis": "manual_individual",
+      "reason_status": "official_2025W48_html_body_and_trend_checked"
     }
   ],
   "schema": "kdca-verified-weekly/v1",
@@ -45,13 +71,13 @@
     "pdf_crosscheck": "not_independent",
     "scope": "approved_2026_weeks_official_followup_revisions_logged",
     "source_sha256": "a87637482e5af4c0251e8858de77f03cbe803d0afecf236fda8258fa10ddb19f",
-    "yoy_status": "unverified_null"
+    "yoy_status": "latest_week_2025W48_verified_official_html"
   },
   "weeks": [
     {
       "covid_hospital_admissions": 48,
       "covid_prior": 272,
-      "ili_per_1000_outpatients": 7.0,
+      "ili_per_1000_outpatients": 7,
       "ili_prior": 4.9,
       "week": 32,
       "year": 2026
@@ -68,7 +94,7 @@
       "covid_hospital_admissions": 61,
       "covid_prior": 367,
       "ili_per_1000_outpatients": 9.2,
-      "ili_prior": 6.0,
+      "ili_prior": 6,
       "week": 34,
       "year": 2026
     },
@@ -91,7 +117,7 @@
     {
       "covid_hospital_admissions": 308,
       "covid_prior": 459,
-      "ili_per_1000_outpatients": 31.0,
+      "ili_per_1000_outpatients": 31,
       "ili_prior": 6.7,
       "week": 37,
       "year": 2026
@@ -100,15 +126,15 @@
       "covid_hospital_admissions": 337,
       "covid_prior": 432,
       "ili_per_1000_outpatients": 32.3,
-      "ili_prior": 8.0,
+      "ili_prior": 8,
       "week": 38,
       "year": 2026
     },
     {
       "covid_hospital_admissions": 248,
       "covid_prior": 399,
-      "ili_per_1000_outpatients": 33.0,
-      "ili_prior": 9.0,
+      "ili_per_1000_outpatients": 33,
+      "ili_prior": 9,
       "week": 39,
       "year": 2026
     },
@@ -163,7 +189,7 @@
     {
       "covid_hospital_admissions": 226,
       "covid_prior": 145,
-      "ili_per_1000_outpatients": 37.0,
+      "ili_per_1000_outpatients": 37,
       "ili_prior": 66.3,
       "week": 46,
       "year": 2026
@@ -178,9 +204,9 @@
     },
     {
       "covid_hospital_admissions": 218,
-      "covid_prior": null,
+      "covid_prior": 138,
       "ili_per_1000_outpatients": 48.2,
-      "ili_prior": null,
+      "ili_prior": 69.4,
       "week": 48,
       "year": 2026
     }
