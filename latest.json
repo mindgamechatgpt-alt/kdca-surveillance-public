@@ -62,6 +62,58 @@
       "source": "https://dportal.kdca.go.kr/pot/bbs/BD_selectBbs.do?q_bbsDocNo=20251204191001246&q_bbsSn=1010&q_clsfNo=2",
       "week": 48,
       "year": 2026
+    },
+    {
+      "after": 135,
+      "approval_basis": "manual_individual",
+      "approved": true,
+      "approved_on": "2026-12-12",
+      "before": null,
+      "metric": "covid_prior",
+      "originalSource": "https://dportal.kdca.go.kr/pot/bbs/BD_selectBbs.do?q_bbsDocNo=20261125170119381&q_bbsSn=1010&q_clsfNo=2",
+      "reason_status": "official_2025W47_html_body_and_trend_checked",
+      "source": "https://dportal.kdca.go.kr/pot/bbs/BD_selectBbs.do?q_bbsDocNo=20251127174122158&q_bbsSn=1010&q_clsfNo=2",
+      "week": 47,
+      "year": 2026
+    },
+    {
+      "after": 70.9,
+      "approval_basis": "manual_individual",
+      "approved": true,
+      "approved_on": "2026-12-12",
+      "before": null,
+      "metric": "flu_prior",
+      "originalSource": "https://dportal.kdca.go.kr/pot/bbs/BD_selectBbs.do?q_bbsDocNo=20261125170119381&q_bbsSn=1010&q_clsfNo=2",
+      "reason_status": "official_2025W47_html_body_and_trend_checked",
+      "source": "https://dportal.kdca.go.kr/pot/bbs/BD_selectBbs.do?q_bbsDocNo=20251127174122158&q_bbsSn=1010&q_clsfNo=2",
+      "week": 47,
+      "year": 2026
+    },
+    {
+      "after": 106,
+      "approval_basis": "manual_individual",
+      "approved": true,
+      "approved_on": "2026-12-12",
+      "before": null,
+      "metric": "covid_prior",
+      "originalSource": "https://dportal.kdca.go.kr/pot/bbs/BD_selectBbs.do?q_bbsDocNo=20261210162425037&q_bbsSn=1010&q_clsfNo=2",
+      "reason_status": "official_2025W49_html_body_and_trend_checked",
+      "source": "https://dportal.kdca.go.kr/pot/bbs/BD_selectBbs.do?q_bbsDocNo=20251211174657946&q_bbsSn=1010&q_clsfNo=2",
+      "week": 49,
+      "year": 2026
+    },
+    {
+      "after": 56.7,
+      "approval_basis": "manual_individual",
+      "approved": true,
+      "approved_on": "2026-12-12",
+      "before": null,
+      "metric": "flu_prior",
+      "originalSource": "https://dportal.kdca.go.kr/pot/bbs/BD_selectBbs.do?q_bbsDocNo=20261210162425037&q_bbsSn=1010&q_clsfNo=2",
+      "reason_status": "official_2025W49_html_body_and_trend_checked",
+      "source": "https://dportal.kdca.go.kr/pot/bbs/BD_selectBbs.do?q_bbsDocNo=20251211174657946&q_bbsSn=1010&q_clsfNo=2",
+      "week": 49,
+      "year": 2026
     }
   ],
   "schema": "kdca-verified-weekly/v1",
@@ -71,10 +123,10 @@
     "pdf_crosscheck": "not_independent",
     "scope": "approved_2026_weeks_official_followup_revisions_logged",
     "source_sha256": "c31b8b0838443758a094e0d89817d1cc0c935f8a2ff1bb7213f9ddbb59ec843b",
-    "yoy_reason": "탐색 범위 내 전년 동주차 소식지 미확보(자료 없음으로 단정하지 않음)",
-    "yoy_source": null,
+    "yoy_reason": "2025년 49주차 공식 HTML 본문·4주 추이 및 50주차 후속 추이 수동 대조",
+    "yoy_source": "https://dportal.kdca.go.kr/pot/bbs/BD_selectBbs.do?q_bbsDocNo=20251211174657946&q_bbsSn=1010&q_clsfNo=2",
     "yoy_source_sha256": null,
-    "yoy_status": "unverified_null"
+    "yoy_status": "verified_official_prior_year"
   },
   "weeks": [
     {
@@ -199,9 +251,9 @@
     },
     {
       "covid_hospital_admissions": 217,
-      "covid_prior": null,
+      "covid_prior": 135,
       "ili_per_1000_outpatients": 41.1,
-      "ili_prior": null,
+      "ili_prior": 70.9,
       "week": 47,
       "year": 2026
     },
@@ -215,9 +267,9 @@
     },
     {
       "covid_hospital_admissions": 194,
-      "covid_prior": null,
+      "covid_prior": 106,
       "ili_per_1000_outpatients": 54.1,
-      "ili_prior": null,
+      "ili_prior": 56.7,
       "week": 49,
       "year": 2026
     }
