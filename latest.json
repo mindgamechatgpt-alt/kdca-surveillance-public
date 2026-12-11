@@ -1,12 +1,12 @@
 {
-  "adoption_notice": "원문 HTML과 4주 추이 자동 대조. 전년 2025년 48주는 공식 HTML 본문·4주 추이 대조 후 보완. 다른 미확인 전년 비교값은 null 유지. 출처는 revision_history.",
+  "adoption_notice": "원문 HTML과 4주 추이 자동 대조. 공식 후속 발표의 과거 수치 변경은 전후·출처·별도 정정 사유 미확인 사실을 기록. 전년 비교는 공식 동주차 본문·4주 추이 검증 시 반영하며 실패 시 null/기존값을 유지하고 사유를 기록.",
   "data_kind": "official_kdca_aggregate_only",
   "interpretation_caution": "2026년 36주 인플루엔자 표본감시기관 확대. 2025년 비교는 해당 주차 원문 확인 자료에 한정.",
   "latest": {
-    "document_no": "20261203163904112",
-    "published_on": "2026-12-03",
-    "url": "https://dportal.kdca.go.kr/pot/bbs/BD_selectBbs.do?q_bbsDocNo=20261203163904112&q_bbsSn=1010&q_clsfNo=2",
-    "week": 48,
+    "document_no": "20261210162425037",
+    "published_on": "2026-12-10",
+    "url": "https://dportal.kdca.go.kr/pot/bbs/BD_selectBbs.do?q_bbsDocNo=20261210162425037&q_bbsSn=1010&q_clsfNo=2",
+    "week": 49,
     "year": 2026
   },
   "publication_status": "auto_validated",
@@ -38,30 +38,30 @@
       "year": 2026
     },
     {
-      "year": 2026,
-      "week": 48,
-      "metric": "covid_prior",
-      "before": null,
       "after": 138,
+      "approval_basis": "manual_individual",
       "approved": true,
       "approved_on": "2026-12-05",
-      "source": "https://dportal.kdca.go.kr/pot/bbs/BD_selectBbs.do?q_bbsDocNo=20251204191001246&q_bbsSn=1010&q_clsfNo=2",
+      "before": null,
+      "metric": "covid_prior",
       "originalSource": "https://dportal.kdca.go.kr/pot/bbs/BD_selectBbs.do?q_bbsDocNo=20261203163904112&q_bbsSn=1010&q_clsfNo=2",
-      "approval_basis": "manual_individual",
-      "reason_status": "official_2025W48_html_body_and_trend_checked"
+      "reason_status": "official_2025W48_html_body_and_trend_checked",
+      "source": "https://dportal.kdca.go.kr/pot/bbs/BD_selectBbs.do?q_bbsDocNo=20251204191001246&q_bbsSn=1010&q_clsfNo=2",
+      "week": 48,
+      "year": 2026
     },
     {
-      "year": 2026,
-      "week": 48,
-      "metric": "flu_prior",
-      "before": null,
       "after": 69.4,
+      "approval_basis": "manual_individual",
       "approved": true,
       "approved_on": "2026-12-05",
-      "source": "https://dportal.kdca.go.kr/pot/bbs/BD_selectBbs.do?q_bbsDocNo=20251204191001246&q_bbsSn=1010&q_clsfNo=2",
+      "before": null,
+      "metric": "flu_prior",
       "originalSource": "https://dportal.kdca.go.kr/pot/bbs/BD_selectBbs.do?q_bbsDocNo=20261203163904112&q_bbsSn=1010&q_clsfNo=2",
-      "approval_basis": "manual_individual",
-      "reason_status": "official_2025W48_html_body_and_trend_checked"
+      "reason_status": "official_2025W48_html_body_and_trend_checked",
+      "source": "https://dportal.kdca.go.kr/pot/bbs/BD_selectBbs.do?q_bbsDocNo=20251204191001246&q_bbsSn=1010&q_clsfNo=2",
+      "week": 48,
+      "year": 2026
     }
   ],
   "schema": "kdca-verified-weekly/v1",
@@ -70,8 +70,11 @@
     "method": "official_html_body_and_4week_trend_consistency",
     "pdf_crosscheck": "not_independent",
     "scope": "approved_2026_weeks_official_followup_revisions_logged",
-    "source_sha256": "a87637482e5af4c0251e8858de77f03cbe803d0afecf236fda8258fa10ddb19f",
-    "yoy_status": "latest_week_2025W48_verified_official_html"
+    "source_sha256": "c31b8b0838443758a094e0d89817d1cc0c935f8a2ff1bb7213f9ddbb59ec843b",
+    "yoy_reason": "탐색 범위 내 전년 동주차 소식지 미확보(자료 없음으로 단정하지 않음)",
+    "yoy_source": null,
+    "yoy_source_sha256": null,
+    "yoy_status": "unverified_null"
   },
   "weeks": [
     {
@@ -208,6 +211,14 @@
       "ili_per_1000_outpatients": 48.2,
       "ili_prior": 69.4,
       "week": 48,
+      "year": 2026
+    },
+    {
+      "covid_hospital_admissions": 194,
+      "covid_prior": null,
+      "ili_per_1000_outpatients": 54.1,
+      "ili_prior": null,
+      "week": 49,
       "year": 2026
     }
   ]
