@@ -1,0 +1,22 @@
+{
+  "checked_at": "2026-12-12T14:24:45.443521+09:00",
+  "collection": "success",
+  "data_as_of": {
+    "document_no": "20261210162425037",
+    "published_on": "2026-12-10",
+    "url": "https://dportal.kdca.go.kr/pot/bbs/BD_selectBbs.do?q_bbsDocNo=20261210162425037&q_bbsSn=1010&q_clsfNo=2",
+    "week": 49,
+    "year": 2026
+  },
+  "feed_sha256": "a162a9cf0505a9c575dd921bc6a4092c240a9b7bb65f4e38ba7dcbf930418434",
+  "last_verified_publication": null,
+  "missing_prior_weeks": [],
+  "public_feed": "success",
+  "publication": "unconfirmed",
+  "readback": "unconfirmed",
+  "reason_code": "no_change",
+  "result": "no_change",
+  "run_id": "48935912536",
+  "schema": "kdca-update-status/v1",
+  "validation": "held"
+}
