@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T22:57:30.639Z",
+  "checked_at": "2026-12-18T23:27:14.046405+00:00",
   "collection": "success",
   "data_as_of": {
     "document_no": "20261217180856243",
@@ -8,27 +8,18 @@
     "week": 50,
     "year": 2026
   },
-  "feed_sha256": "7966e31e014e80ee5bedebc91bd2de338e29807f053801c1438ccde93f2a5e64",
+  "feed_sha256": "234382cd8247798e06c0a2d300c96711dbd85f4dd344d4eba799213c5124c807",
   "last_verified_publication": {
-    "at": "2026-12-18T22:57:30.639Z",
-    "commit_sha": "78a5d424b0899f4c4ce06d52241fe9c150c3a631",
-    "feed_sha256": "7966e31e014e80ee5bedebc91bd2de338e29807f053801c1438ccde93f2a5e64"
+    "at": "2026-12-18T23:27:14.046405+00:00",
+    "commit_sha": "d2e62dcdb8602cbc33b20c9048f026ce59ec198a",
+    "feed_sha256": "234382cd8247798e06c0a2d300c96711dbd85f4dd344d4eba799213c5124c807"
   },
-  "missing_prior_weeks": [
-    {
-      "year": 2025,
-      "week": 50,
-      "metrics": [
-        "covid_prior",
-        "ili_prior"
-      ]
-    }
-  ],
+  "missing_prior_weeks": [],
   "public_feed": "success",
   "publication": "success",
   "readback": "success",
-  "reason_code": "manual_status_recovery",
-  "result": "partial",
+  "reason_code": "manual_prior_fill",
+  "result": "saved",
   "run_id": "50206981329",
   "schema": "kdca-update-status/v1",
   "validation": "success"
