@@ -1,18 +1,18 @@
 {
-  "checked_at": "2026-12-18T23:27:14.046405+00:00",
+  "checked_at": "2026-12-25T05:41:18.737548+00:00",
   "collection": "success",
   "data_as_of": {
-    "document_no": "20261217180856243",
-    "published_on": "2026-12-17",
-    "url": "https://dportal.kdca.go.kr/pot/bbs/BD_selectBbs.do?q_bbsDocNo=20261217180856243&q_bbsSn=1010&q_clsfNo=2",
-    "week": 50,
+    "document_no": "20261224143056170",
+    "published_on": "2026-12-24",
+    "url": "https://dportal.kdca.go.kr/pot/bbs/BD_selectBbs.do?q_bbsDocNo=20261224143056170&q_bbsSn=1010&q_clsfNo=2",
+    "week": 51,
     "year": 2026
   },
-  "feed_sha256": "234382cd8247798e06c0a2d300c96711dbd85f4dd344d4eba799213c5124c807",
+  "feed_sha256": "50aafb9ea4dcb0b8832e820f8e02037e0ba61777cfdc60c96ef80d5f4fd82acc",
   "last_verified_publication": {
-    "at": "2026-12-18T23:27:14.046405+00:00",
-    "commit_sha": "d2e62dcdb8602cbc33b20c9048f026ce59ec198a",
-    "feed_sha256": "234382cd8247798e06c0a2d300c96711dbd85f4dd344d4eba799213c5124c807"
+    "at": "2026-12-25T05:41:18.737548+00:00",
+    "commit_sha": "a7c7b821b3ebb70f7c62e25e006e5db1febb55b8",
+    "feed_sha256": "50aafb9ea4dcb0b8832e820f8e02037e0ba61777cfdc60c96ef80d5f4fd82acc"
   },
   "missing_prior_weeks": [],
   "public_feed": "success",
@@ -20,7 +20,7 @@
   "readback": "success",
   "reason_code": "manual_prior_fill",
   "result": "saved",
-  "run_id": "50206981329",
+  "run_id": "51733395934",
   "schema": "kdca-update-status/v1",
   "validation": "success"
 }
